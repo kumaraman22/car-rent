@@ -1,0 +1,29 @@
+[
+  {
+    "id": "d5a2d8cb-9a1a-4fe7-a11a-af5ca834fd47",
+    "name": "Test Customer",
+    "email": "test109385@rentaldrive.com",
+    "phone": "+1 555 010 2026",
+    "passwordHash": "a78d330b6e4209d8834271251980cbeec1219393f899b06a8b2e3c5c736b5cc7d0a641f27ef5fc7ddebf87f77e87d5272594eedec171976c17846f870c78d516",
+    "passwordSalt": "5680e0bbb1411402a1f23801085710c7",
+    "createdAt": "2026-07-20T02:59:47.167Z"
+  },
+  {
+    "id": "846a4b71-1077-478e-abd2-c522b79fd0cf",
+    "name": "QA Customer",
+    "email": "customer1784516431728@rentaldrive.test",
+    "phone": "+1 555 010 2026",
+    "passwordHash": "1b9d97ad809ddecb2bb946b3fb1a86d5d4094e42ef836ed6802490dea043087d6b416cf2d4cc42d69c671f638337079496f7d7555e76bd45fb8c55faae3ea50d",
+    "passwordSalt": "561f47d60c9bed0974b570ce7fd0eaa3",
+    "createdAt": "2026-07-20T03:00:34.013Z"
+  },
+  {
+    "id": "4b485936-0ebb-4ff9-858d-1d5b245758e3",
+    "name": "Aman",
+    "email": "kumaman47969@gmail.com",
+    "phone": "8825178270",
+    "passwordHash": "109a0a7b414de04ee666196115c3eaa46840dcce1c53c625d7a2965bfcca84adb1cdba27f735ddb13c546750255626a136c369795e7525bb6e7727bb12b51079",
+    "passwordSalt": "622cb8e472e566d16ecae9ddb8dab4b4",
+    "createdAt": "2026-07-20T03:03:58.444Z"
+  }
+]
